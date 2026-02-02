@@ -1,0 +1,20 @@
+[
+  {
+    "WorkflowName": "basicWorkflow",
+    "Rules": [
+      {
+        "RuleName": "simpleCalculation",
+        "Expression": "true",
+        "RuleExpressionType": "LambdaExpression",
+        "Actions": {
+          "OnSuccess": {
+            "Name": "OutputExpression",
+            "Context": {
+              "Expression": "input.value1 * input.value2"
+            }
+          }
+        }
+      }
+    ]
+  }
+]
